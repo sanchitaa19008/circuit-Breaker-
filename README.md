@@ -47,10 +47,6 @@ Example: 20 quintal, price ₹2,700, fee 2%, transport ₹30/qtl, own cost ₹0
 1. Download `index.html`
 2. Open it in any browser
 
-### Host free on GitHub Pages
-
-Repo **Settings → Pages → Deploy from branch → `main` / root**
-
 ---
 
 ## Project Structure
