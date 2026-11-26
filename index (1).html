@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mandi Bhav – compare markets</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Mandi Bhav</h1>
+  <p class="sub" id="today"></p>
+  <span class="sample">Sample prices: type today’s real rates into the price boxes</span>
+
+  <div class="chips" id="chips" role="group" aria-label="Choose crop"></div>
+
+  <div class="inputs">
+    <label>Quantity (quintal)<input type="number" id="qty" min="0" step="1" value="20" inputmode="decimal"></label>
+    <label>Mandi fee + commission (%)<input type="number" id="fee" min="0" max="100" step="0.5" value="2" inputmode="decimal"></label>
+    <label>Your cost (₹ per quintal, optional)<input type="number" id="cost" min="0" step="10" value="0" inputmode="decimal"></label>
+    <label>Flag prices older than (days, min 1)<input type="number" id="stale" min="1" step="1" value="2" inputmode="numeric"></label>
+  </div>
+
+  <div class="best-banner" id="banner"></div>
+
+  <div class="tablewrap">
+    <table>
+      <thead><tr>
+        <th>Market</th><th>Price (₹/qtl)</th><th>Transport (₹/qtl)</th><th>Sale value</th><th>Net profit</th><th>Per quintal</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="note">Net profit = quantity × (price − fee − transport − your cost). Amber warning: price older than your limit. Red: 3 or more days beyond the limit. Distances are approximate sample values from Lucknow, so adjust the transport rate for your own location. Changing a price to a new value marks it as updated today; restoring the original value brings back its real age.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
